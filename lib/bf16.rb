@@ -10,7 +10,10 @@ module Bf16
   ANTHROPIC_BASE_URL = "https://api.bf16.ai"
 
   MODEL_DEEPSEEK_V41_FLASH = "deepseek/deepseek-v4.1-flash-uncensored"
+  MODEL_DEEPSEEK_V41_FLASH_1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
   MODEL_DEEPSEEK_V41_FLASH_FAST = "deepseek/deepseek-v4.1-flash-uncensored-fast"
+  MODEL_DEEPSEEK_V41_FLASH_1017_EXL3 = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"
+  MODEL_QWEN4_35B = "qwen/qwen4-35b-a3b-uncensored"
   MODEL_GLM_53_FLASH = "zai-org/glm-5.3-flash-uncensored"
   MODEL_GLM_53 = "zai-org/glm-5.3-uncensored"
   MODEL_KIMI_K31_PRO = "moonshotai/kimi-k3.1-pro-uncensored"
