@@ -12,7 +12,9 @@ module Bf16
   MODEL_DEEPSEEK_V41_FLASH = "deepseek/deepseek-v4.1-flash-uncensored"
   MODEL_DEEPSEEK_V41_FLASH_1214 = "deepseek/deepseek-v4.1-flash-1214-uncensored"
   MODEL_DEEPSEEK_V41_FLASH_FAST = "deepseek/deepseek-v4.1-flash-uncensored-fast"
-  MODEL_DEEPSEEK_V41_FLASH_1017_EXL3 = "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw"
+  MODEL_DEEPSEEK_V41_FLASH_1214_FAST = "deepseek/deepseek-v4.1-flash-1214-uncensored-fast"
+  # Deprecated legacy alias; seamlessly routed to DeepSeek V4.1 Flash 1214.
+  MODEL_DEEPSEEK_V41_FLASH_1017_EXL3 = "deepseek/deepseek-v4.1-flash-uncensored"
   MODEL_QWEN4_35B = "qwen/qwen4-35b-a3b-uncensored"
   MODEL_GLM_53_FLASH = "zai-org/glm-5.3-flash-uncensored"
   MODEL_GLM_53 = "zai-org/glm-5.3-uncensored"
