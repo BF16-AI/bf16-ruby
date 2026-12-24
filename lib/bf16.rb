@@ -18,6 +18,8 @@ module Bf16
   MODEL_QWEN4_35B = "qwen/qwen4-35b-a3b-uncensored"
   MODEL_GLM_53_FLASH = "zai-org/glm-5.3-flash-uncensored"
   MODEL_GLM_53 = "zai-org/glm-5.3-uncensored"
+  # Text and image input; slower output than GLM-5.3.
+  MODEL_GLM_54 = "zai-org/glm-5.4-uncensored"
   MODEL_KIMI_K31_PRO = "moonshotai/kimi-k3.1-pro-uncensored"
   MODEL_AUTO = "bf16/auto"
 
